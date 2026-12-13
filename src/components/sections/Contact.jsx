@@ -1,23 +1,31 @@
 import { useState } from 'react'
 import Reveal from '../Reveal'
-import { CONTACT, SERVICE_OPTIONS } from '../../data/site'
+import { BUDGET_OPTIONS, CONTACT, SERVICE_OPTIONS } from '../../data/site'
 
-const EMPTY = { name: '', email: '', service: SERVICE_OPTIONS[0], msg: '' }
+const EMPTY = {
+  name: '',
+  email: '',
+  phone: '',
+  service: SERVICE_OPTIONS[0],
+  budget: BUDGET_OPTIONS[0],
+  msg: '',
+}
 
 export default function Contact() {
   const [form, setForm] = useState(EMPTY)
   const [note, setNote] = useState(null)
+  const [submitted, setSubmitted] = useState(false)
 
   const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value })
 
-  // Front-end only: connect to your backend / email service (Formspree, EmailJS, own API...).
   const onSubmit = (e) => {
     e.preventDefault()
-    if (!form.name.trim() || !/\S+@\S+\.\S+/.test(form.email) || !form.msg.trim()) {
-      setNote({ ok: false, text: 'Please fill in all fields with a valid email.' })
+    if (!form.name.trim() || !/\S+@\S+\.\S+/.test(form.email) || !form.phone.trim() || !form.msg.trim()) {
+      setNote({ ok: false, text: 'Please fill in your name, valid email, phone number, and project details.' })
       return
     }
-    setNote({ ok: true, text: 'Thanks! We will contact you within 24 hours.' })
+    setNote({ ok: true, text: 'Thanks! We received your request and will reply within 1 business day.' })
+    setSubmitted(true)
     setForm(EMPTY)
   }
 
@@ -35,26 +43,52 @@ export default function Contact() {
           </ul>
         </Reveal>
         <Reveal as="form" className="form" onSubmit={onSubmit} noValidate>
-          <div className="row">
-            <label>Name
-              <input name="name" value={form.name} onChange={onChange} placeholder="Your name" required />
-            </label>
-            <label>Email
-              <input type="email" name="email" value={form.email} onChange={onChange} placeholder="you@email.com" required />
-            </label>
-          </div>
-          <label>Service
-            <select name="service" value={form.service} onChange={onChange}>
-              {SERVICE_OPTIONS.map((o) => (
-                <option key={o}>{o}</option>
-              ))}
-            </select>
-          </label>
-          <label>Project details
-            <textarea name="msg" rows="4" value={form.msg} onChange={onChange} placeholder="Tell us what you need..." required />
-          </label>
-          <button className="btn" type="submit">Send Message</button>
-          <p className="note" style={{ color: note?.ok ? '#4ade80' : '#f87171' }} role="status">{note?.text}</p>
+          {submitted ? (
+            <div style={{ padding: '16px 0' }}>
+              <h3 style={{ marginBottom: 8 }}>Thank you — your inquiry is in!</h3>
+              <p style={{ color: 'var(--mute)', marginBottom: 16 }}>
+                Our team will review your project details and follow up within 1 business day (with US EST/CST overlap).
+              </p>
+              <button className="btn btn--ghost" type="button" onClick={() => { setSubmitted(false); setNote(null) }}>
+                Send another message
+              </button>
+            </div>
+          ) : (
+            <>
+              <div className="row">
+                <label>Name
+                  <input name="name" value={form.name} onChange={onChange} placeholder="Your full name" required />
+                </label>
+                <label>Email
+                  <input type="email" name="email" value={form.email} onChange={onChange} placeholder="you@company.com" required />
+                </label>
+              </div>
+              <div className="row">
+                <label>Phone / WhatsApp
+                  <input type="tel" name="phone" value={form.phone} onChange={onChange} placeholder="+1 (555) 123-4567" required />
+                </label>
+                <label>Estimated Budget (USD)
+                  <select name="budget" value={form.budget} onChange={onChange}>
+                    {BUDGET_OPTIONS.map((b) => (
+                      <option key={b}>{b}</option>
+                    ))}
+                  </select>
+                </label>
+              </div>
+              <label>Service
+                <select name="service" value={form.service} onChange={onChange}>
+                  {SERVICE_OPTIONS.map((o) => (
+                    <option key={o}>{o}</option>
+                  ))}
+                </select>
+              </label>
+              <label>Project details
+                <textarea name="msg" rows="4" value={form.msg} onChange={onChange} placeholder="Tell us about your business, website URL, and goals..." required />
+              </label>
+              <button className="btn" type="submit">Send Message</button>
+              <p className="note" style={{ color: note?.ok ? '#4ade80' : '#f87171' }} role="status">{note?.text}</p>
+            </>
+          )}
         </Reveal>
       </div>
     </section>

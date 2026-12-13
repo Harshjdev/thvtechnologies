@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import SectionHead from '../SectionHead'
 import { PORTFOLIO } from '../../data/site'
 
@@ -20,11 +21,18 @@ function WorkCard({ w }) {
             <i key={t}>{t}</i>
           ))}
         </div>
-        {w.links.map((l) => (
-          <a key={l.url} className="more" href={l.url} target="_blank" rel="noopener noreferrer">
-            {l.label} →
-          </a>
-        ))}
+        <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap' }}>
+          {w.caseStudyTo && (
+            <Link className="more" to={w.caseStudyTo}>
+              Read Case Study →
+            </Link>
+          )}
+          {w.links.map((l) => (
+            <a key={l.url} className="more" href={l.url} target="_blank" rel="noopener noreferrer">
+              {l.label} →
+            </a>
+          ))}
+        </div>
       </div>
     </article>
   )

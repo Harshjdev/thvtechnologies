@@ -16,6 +16,9 @@ export default function Footer() {
             <li>📧 <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
             <li>📞 <a href={CONTACT.phoneHref}>{CONTACT.phone}</a></li>
             <li>📍 {CONTACT.address}</li>
+            {CONTACT.linkedin && (
+              <li>🔗 <a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            )}
           </ul>
         </div>
         <div>
@@ -29,7 +32,9 @@ export default function Footer() {
           <h4>Company</h4>
           <Link to={hashLink('about')}>About</Link>
           <Link to={hashLink('portfolio')}>Portfolio</Link>
-          <Link to={hashLink('process')}>Process</Link>
+          <Link to="/pricing">USD Pricing</Link>
+          <Link to="/audit">Free Audit</Link>
+          <Link to="/blog">Blog</Link>
           <Link to={hashLink('contact')}>Contact</Link>
         </div>
         <div>

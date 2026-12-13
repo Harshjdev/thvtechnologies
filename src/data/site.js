@@ -1,19 +1,17 @@
 export const NAV_LINKS = [
-  { label: 'About', hash: 'about' },
   { label: 'Services', hash: 'services' },
   { label: 'Portfolio', hash: 'portfolio' },
-  { label: 'Why Us', hash: 'why' },
-  { label: 'Pricing', hash: 'pricing' },
-  { label: 'FAQ', hash: 'faq' },
-  { label: 'Blogs', to: '/blog' },
+  { label: 'Pricing', to: '/pricing' },
+  { label: 'Free Audit', to: '/audit' },
+  { label: 'Blog', to: '/blog' },
 ]
 
-export const TYPED_WORDS = ['websites', 'web apps', 'mobile apps', 'brands', 'UI/UX designs']
+export const TYPED_WORDS = ['US home-service pros', 'dental practices', 'HVAC & plumbing', 'roofing & solar', 'local service brands']
 
 export const STATS = [
-  { value: 150, label: 'Projects delivered' },
-  { value: 80, label: 'Happy clients' },
-  { value: 8, label: 'Years of experience' },
+  { value: '14 Days', label: 'Typical launch turnaround' },
+  { value: '100%', label: 'Custom code & ownership' },
+  { value: 'EST / CST', label: 'Daily US overlap' },
 ]
 
 export const TECH_MARQUEE = ['React', 'Next.js', 'Node.js', 'Flutter', 'React Native', 'Swift', 'Kotlin', 'Laravel', 'Python', 'AWS', 'Figma', 'MongoDB']
@@ -58,6 +56,7 @@ export const PORTFOLIO = [
     kind: 'Website · Finance · USA',
     desc: 'Debt relief lead-generation website with an interactive savings calculator, qualification form and click-to-call support.',
     tags: ['Lead Generation', 'Calculator', 'Responsive'],
+    caseStudyTo: '/case-studies/debtease-relief',
     links: [{ label: 'Visit debteaserelif.com', url: 'https://debteaserelif.com/' }],
   },
   {
@@ -79,12 +78,82 @@ export const PROCESS = [
 export const INDUSTRIES = ['🏦 Finance', '🛍️ Retail & E-commerce', '🏥 Healthcare', '🎓 Education', '🏠 Real Estate', '✈️ Travel', '🎬 Entertainment', '⚡ Energy', '📡 Telecom', '🏛️ Government']
 
 export const PLANS = [
-  { name: 'Starter', tagline: 'For small businesses & startups', cta: 'Get Estimate', ghost: true,
-    features: ['5–8 page responsive website', 'Modern UI design', 'Basic SEO setup', 'Contact form & WhatsApp chat', '1 month free support'] },
-  { name: 'Growth', tagline: 'For web apps, e-commerce & mobile', cta: 'Get Estimate', featured: true,
-    features: ['Custom web or mobile app', 'UI/UX design & prototype', 'Admin panel & payments', 'API integrations', '3 months free support'] },
-  { name: 'Dedicated Team', tagline: 'For long-term & enterprise needs', cta: 'Talk to Us', ghost: true,
-    features: ['Developers, designers & QA', 'Monthly flexible contract', 'Project manager included', 'Marketing & growth support', 'SLA-backed maintenance'] },
+  {
+    name: 'Starter',
+    price: '$799',
+    cadence: 'one-time',
+    tagline: 'For local service pros & dental clinics needing a fast, high-converting site',
+    cta: 'Book Free Audit',
+    to: '/audit',
+    ghost: true,
+    features: [
+      '5-page conversion-focused website',
+      'Mobile-first UI + click-to-call CTAs',
+      'On-page local SEO & Google Maps setup',
+      'Lead capture form + thank-you tracking',
+      '14-day launch & 30 days post-launch support',
+    ],
+  },
+  {
+    name: 'Growth',
+    price: '$1,499',
+    cadence: 'one-time',
+    tagline: 'For multi-service teams scaling local SEO, booking & lead capture',
+    cta: 'Book Free Audit',
+    to: '/audit',
+    featured: true,
+    features: [
+      'Up to 12 pages (service + city SEO pages)',
+      'Online booking / calendar integration',
+      'Technical SEO, schema & speed optimization',
+      'Review widget, call-tracking & analytics setup',
+      '60 days priority support & training',
+    ],
+  },
+  {
+    name: 'Dedicated Growth Partner',
+    price: 'Custom',
+    cadence: 'monthly retainer',
+    tagline: 'Ongoing local SEO, landing pages & full-stack engineering',
+    cta: 'Talk to Us',
+    to: '/audit',
+    ghost: true,
+    features: [
+      'Monthly local SEO & Google Business optimization',
+      'New service-area landing pages & A/B tests',
+      'Dedicated developer & SEO strategist',
+      'Weekly US-hours check-ins & reporting',
+      'Priority SLA & continuous maintenance',
+    ],
+  },
+]
+
+export const BUDGET_OPTIONS = [
+  '$799 – Starter Website',
+  '$1,499 – Growth Website + Local SEO',
+  '$2,500+ – Custom Web / App / Retainer',
+  'Not sure yet — start with Free Audit',
+]
+
+export const TESTIMONIALS = [
+  {
+    quote: 'Replace with approved client quote once client permission is confirmed.',
+    name: 'Client Full Name (Pending Permission)',
+    business: 'Dental Practice / Home-Service Co.',
+    city: 'Austin, TX',
+  },
+  {
+    quote: 'Replace with approved client quote once client permission is confirmed.',
+    name: 'Client Full Name (Pending Permission)',
+    business: 'HVAC / Plumbing Services',
+    city: 'Phoenix, AZ',
+  },
+  {
+    quote: 'Replace with approved client quote once client permission is confirmed.',
+    name: 'Client Full Name (Pending Permission)',
+    business: 'Finance / Lead-Gen Brand',
+    city: 'Miami, FL',
+  },
 ]
 
 export const FAQS = [
@@ -99,12 +168,23 @@ export const CONTACT = {
   email: 'admin@thvtechnologies.com',
   phone: '+91 70420 88606',
   phoneHref: 'tel:+917042088606',
-  address: 'India',
-  hours: 'Mon – Sat, 10:00 – 19:00',
+  address: 'New Delhi, India · serving US clients',
+  hours: 'Mon – Sat, US EST/CST overlap available',
   whatsapp: 'https://wa.me/917042088606',
+  linkedin: 'https://www.linkedin.com/company/thv-technologies/',
+  bookingUrl: 'https://cal.com/thvtechnologies/free-audit',
 }
 
-export const SERVICE_OPTIONS = ['Website Development', 'Web App', 'Mobile App', 'UI/UX Design', 'Digital Marketing', 'Other']
+export const SERVICE_OPTIONS = [
+  'Website + Local SEO (Home Services)',
+  'Dental Practice Website & Booking',
+  'Website Development',
+  'Web App',
+  'Mobile App',
+  'UI/UX Design',
+  'Digital Marketing',
+  'Other',
+]
 
 export const LEGAL_LINKS = [
   { to: '/terms', label: 'Terms & Conditions' },

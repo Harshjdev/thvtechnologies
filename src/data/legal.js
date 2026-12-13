@@ -63,11 +63,11 @@ export const legalPages = {
         "blocks": [
           {
             "ul": [
-              "Fees, milestones and payment schedule are stated in the proposal or SOW.",
-              "Unless agreed otherwise, a non-refundable advance is required before work starts, with remaining payments tied to milestones.",
-              "Invoices are due within 7 days of issue unless stated otherwise.",
+              "Fees, milestones and payment schedule are stated in the proposal or SOW. For US and international clients, quotes and invoices are issued in USD; domestic Indian clients are billed in INR.",
+              "Unless agreed otherwise, a 50% advance is required before work starts, with the remaining 50% due upon launch approval or agreed milestones.",
+              "Invoices are due within 7 days of issue unless stated otherwise and may be paid via international wire, ACH, or approved card/payment links.",
               "Late payments may attract interest at 1.5% per month and we may pause work or withhold deliverables until dues are cleared.",
-              "Fees exclude applicable taxes (e.g. GST), third-party licences, hosting, domains, app-store fees and paid advertising spend unless explicitly included."
+              "Eligible export-of-services invoices to clients outside India are zero-rated under Indian GST (subject to applicable export documentation/LUT). Domestic Indian invoices include applicable GST. Fees exclude third-party licences, hosting, domains, app-store fees, bank transfer fees, and paid advertising spend unless explicitly included."
             ]
           }
         ]

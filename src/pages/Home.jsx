@@ -4,6 +4,7 @@ import About from '../components/sections/About'
 import Services from '../components/sections/Services'
 import WhyUs from '../components/sections/WhyUs'
 import Portfolio from '../components/sections/Portfolio'
+import Testimonials from '../components/sections/Testimonials'
 import Process from '../components/sections/Process'
 import Industries from '../components/sections/Industries'
 import Pricing from '../components/sections/Pricing'
@@ -22,6 +23,7 @@ export default function Home() {
       <Services />
       <WhyUs />
       <Portfolio />
+      <Testimonials />
       <Process />
       <Industries />
       <Pricing />

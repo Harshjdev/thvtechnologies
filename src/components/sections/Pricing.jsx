@@ -8,22 +8,25 @@ export default function Pricing() {
     <section className="section" id="pricing">
       <div className="container">
         <SectionHead
-          eyebrow="Engagement models"
-          title="Flexible ways to work with us"
-          text="Pick the model that fits your budget and stage. Final pricing depends on scope — get a free estimate."
+          eyebrow="Transparent USD pricing"
+          title="Built for US service businesses"
+          text="Clear, fixed-scope USD packages with zero hidden fees. Start with a free 15-minute website & local SEO audit."
         />
         <div className="cards three">
           {PLANS.map((p) => (
             <Reveal as="article" className={`card plan${p.featured ? ' featured' : ''}`} key={p.name}>
               {p.featured && <span className="badge">Most popular</span>}
               <h3>{p.name}</h3>
+              <p className="price" style={{ fontSize: '2rem', fontWeight: 700, margin: '8px 0 4px', fontFamily: '"Space Grotesk", sans-serif' }}>
+                {p.price} <small style={{ fontSize: '.85rem', fontWeight: 500, color: 'var(--mute)' }}>/ {p.cadence}</small>
+              </p>
               <p className="tagline">{p.tagline}</p>
               <ul className="ticks">
                 {p.features.map((f) => (
                   <li key={f}>{f}</li>
                 ))}
               </ul>
-              <Link to={{ pathname: '/', hash: '#contact' }} className={`btn${p.ghost ? ' btn--ghost' : ''}`}>
+              <Link to={p.to || '/audit'} className={`btn${p.ghost ? ' btn--ghost' : ''}`}>
                 {p.cta}
               </Link>
             </Reveal>

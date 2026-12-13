@@ -1,13 +1,12 @@
 import { Link } from 'react-router-dom'
 import useTyped from '../../hooks/useTyped'
-import useCountUp from '../../hooks/useCountUp'
 import { STATS, TYPED_WORDS } from '../../data/site'
 
 function Stat({ value, label }) {
-  const n = useCountUp(value)
   return (
     <div>
-      <b>{n}</b>+<small>{label}</small>
+      <b>{value}</b>
+      <small>{label}</small>
     </div>
   )
 }
@@ -20,19 +19,19 @@ export default function Hero() {
       <div className="blob b2"></div>
       <div className="container hero__in">
         <div className="hero__text">
-          <span className="pill">🚀 Full-cycle software development company</span>
+          <span className="pill">🇺🇸 Websites &amp; Local SEO for US Service Businesses</span>
           <h1>
-            We build <span className="grad">{word}</span>
+            High-converting websites &amp; local SEO for <span className="grad">{word}</span>
             <br />
-            that grow your business.
+            built to book more calls.
           </h1>
           <p>
-            From idea to launch — THV Technologies designs and develops websites, web apps, mobile apps and digital
-            marketing solutions that look great and perform even better.
+            THV Technologies helps US home-service companies and dental practices rank higher on Google Maps, turn
+            visitors into booked appointments, and launch fast, custom-built websites.
           </p>
           <div className="hero__cta">
-            <Link to={{ pathname: '/', hash: '#contact' }} className="btn">Start Your Project</Link>
-            <Link to={{ pathname: '/', hash: '#portfolio' }} className="btn btn--ghost">View Portfolio →</Link>
+            <Link to="/audit" className="btn">Get a Free Site Audit</Link>
+            <Link to="/pricing" className="btn btn--ghost">See USD Pricing →</Link>
           </div>
           <div className="trust">
             {STATS.map((s) => (
