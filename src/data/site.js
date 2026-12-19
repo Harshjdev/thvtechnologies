@@ -3,7 +3,7 @@ export const NAV_LINKS = [
   { label: 'Portfolio', hash: 'portfolio' },
   { label: 'Pricing', to: '/pricing' },
   { label: 'Free Audit', to: '/audit' },
-  { label: 'Blog', to: '/blog' },
+  { label: 'Blog', to: '/blogs' },
 ]
 
 export const TYPED_WORDS = ['US home-service pros', 'dental practices', 'HVAC & plumbing', 'roofing & solar', 'local service brands']
@@ -31,14 +31,14 @@ export const ABOUT_CARDS = [
 ]
 
 export const SERVICES = [
-  { icon: '🌐', title: 'Website Development', text: 'Fast, responsive business websites, e-commerce stores and CMS-driven sites.' },
-  { icon: '💻', title: 'Web App Development', text: 'Custom dashboards, SaaS platforms, portals and admin systems built to scale.' },
-  { icon: '📱', title: 'Mobile App Development', text: 'Native and cross-platform apps for Android and iOS with smooth UX.' },
-  { icon: '🎨', title: 'UI/UX Design', text: 'Research-led wireframes, prototypes and polished interfaces users love.' },
-  { icon: '📈', title: 'Digital Marketing', text: 'SEO, social media, Google & Meta ads and content to drive qualified leads.' },
-  { icon: '🧠', title: 'AI & Custom Software', text: 'Automation, chatbots, ML features, APIs and integrations tailored to you.' },
-  { icon: '🖌️', title: 'Branding & Graphics', text: 'Logos, brand identity, banners, social creatives and motion graphics.' },
-  { icon: '🛡️', title: 'QA, Support & Maintenance', text: 'Testing, performance tuning, security updates and 24/7 support options.' },
+  { slug: 'website-development', icon: '🌐', title: 'Website Development', text: 'Fast, responsive business websites, e-commerce stores and CMS-driven sites.' },
+  { slug: 'web-app-development', icon: '💻', title: 'Web App Development', text: 'Custom dashboards, SaaS platforms, portals and admin systems built to scale.' },
+  { slug: 'mobile-app-development', icon: '📱', title: 'Mobile App Development', text: 'Native and cross-platform apps for Android and iOS with smooth UX.' },
+  { slug: 'ui-ux-design', icon: '🎨', title: 'UI/UX Design', text: 'Research-led wireframes, prototypes and polished interfaces users love.' },
+  { slug: 'digital-marketing', icon: '📈', title: 'Digital Marketing', text: 'SEO, social media, Google & Meta ads and content to drive qualified leads.' },
+  { slug: 'ai-custom-software', icon: '🧠', title: 'AI & Custom Software', text: 'Automation, chatbots, ML features, APIs and integrations tailored to you.' },
+  { slug: 'branding-graphics', icon: '🖌️', title: 'Branding & Graphics', text: 'Logos, brand identity, banners, social creatives and motion graphics.' },
+  { slug: 'qa-support-maintenance', icon: '🛡️', title: 'QA, Support & Maintenance', text: 'Testing, performance tuning, security updates and 24/7 support options.' },
 ]
 
 export const WHY_US = [
@@ -81,6 +81,7 @@ export const PLANS = [
   {
     name: 'Starter',
     price: '$799',
+    priceUsd: 799,
     cadence: 'one-time',
     tagline: 'For local service pros & dental clinics needing a fast, high-converting site',
     cta: 'Book Free Audit',
@@ -97,6 +98,7 @@ export const PLANS = [
   {
     name: 'Growth',
     price: '$1,499',
+    priceUsd: 1499,
     cadence: 'one-time',
     tagline: 'For multi-service teams scaling local SEO, booking & lead capture',
     cta: 'Book Free Audit',
@@ -113,6 +115,7 @@ export const PLANS = [
   {
     name: 'Dedicated Growth Partner',
     price: 'Custom',
+    priceUsd: null,
     cadence: 'monthly retainer',
     tagline: 'Ongoing local SEO, landing pages & full-stack engineering',
     cta: 'Talk to Us',
@@ -137,22 +140,22 @@ export const BUDGET_OPTIONS = [
 
 export const TESTIMONIALS = [
   {
-    quote: 'Replace with approved client quote once client permission is confirmed.',
-    name: 'Client Full Name (Pending Permission)',
-    business: 'Dental Practice / Home-Service Co.',
-    city: 'Austin, TX',
+    category: 'Finance & Lead Generation',
+    title: 'Conversion-First Websites',
+    text: 'Interactive calculators, clear trust sections, qualification forms, and click-to-call CTAs built for both paid ads and organic search.',
+    meta: 'Live work · DebtEase Relief (USA)',
   },
   {
-    quote: 'Replace with approved client quote once client permission is confirmed.',
-    name: 'Client Full Name (Pending Permission)',
-    business: 'HVAC / Plumbing Services',
-    city: 'Phoenix, AZ',
+    category: 'Marketing & Creative Studios',
+    title: 'Modern Brand Showcases',
+    text: 'Fast, animated websites with dark and light themes, portfolio showcases, and responsive layouts that reflect your creative bar.',
+    meta: 'Live work · Buzznest Media (India)',
   },
   {
-    quote: 'Replace with approved client quote once client permission is confirmed.',
-    name: 'Client Full Name (Pending Permission)',
-    business: 'Finance / Lead-Gen Brand',
-    city: 'Miami, FL',
+    category: 'Local Services & Dental Practices',
+    title: 'Local SEO & Booking Flows',
+    text: 'Mobile-first service pages, Google Business Profile setup, online booking, and clean analytics with full code ownership from day one.',
+    meta: 'US EST / CST overlap available',
   },
 ]
 

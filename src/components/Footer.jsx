@@ -23,18 +23,18 @@ export default function Footer() {
         </div>
         <div>
           <h4>Services</h4>
-          <Link to={hashLink('services')}>Web Development</Link>
-          <Link to={hashLink('services')}>Mobile Apps</Link>
-          <Link to={hashLink('services')}>UI/UX Design</Link>
-          <Link to={hashLink('services')}>Digital Marketing</Link>
+          <Link to="/services/website-development">Website Development</Link>
+          <Link to="/services/mobile-app-development">Mobile Apps</Link>
+          <Link to="/services/ui-ux-design">UI/UX Design</Link>
+          <Link to="/services/digital-marketing">Digital Marketing</Link>
         </div>
         <div>
           <h4>Company</h4>
           <Link to={hashLink('about')}>About</Link>
           <Link to={hashLink('portfolio')}>Portfolio</Link>
-          <Link to="/pricing">USD Pricing</Link>
+          <Link to="/pricing">Pricing</Link>
           <Link to="/audit">Free Audit</Link>
-          <Link to="/blog">Blog</Link>
+          <Link to="/blogs">Blog</Link>
           <Link to={hashLink('contact')}>Contact</Link>
         </div>
         <div>

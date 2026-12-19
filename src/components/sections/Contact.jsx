@@ -1,20 +1,32 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import Reveal from '../Reveal'
-import { BUDGET_OPTIONS, CONTACT, SERVICE_OPTIONS } from '../../data/site'
+import { CONTACT, SERVICE_OPTIONS } from '../../data/site'
+import { useCurrency } from '../../hooks/useCurrency'
 
 const EMPTY = {
   name: '',
   email: '',
   phone: '',
   service: SERVICE_OPTIONS[0],
-  budget: BUDGET_OPTIONS[0],
+  budget: 'starter',
   msg: '',
 }
 
 export default function Contact() {
+  const { currency, formatFromUsd } = useCurrency()
   const [form, setForm] = useState(EMPTY)
   const [note, setNote] = useState(null)
   const [submitted, setSubmitted] = useState(false)
+
+  const budgetOptions = useMemo(
+    () => [
+      { value: 'starter', label: `${formatFromUsd(799)} – Starter Website` },
+      { value: 'growth', label: `${formatFromUsd(1499)} – Growth Website + Local SEO` },
+      { value: 'custom', label: `${formatFromUsd(2500)}+ – Custom Web / App / Retainer` },
+      { value: 'unsure', label: 'Not sure yet — start with Free Audit' },
+    ],
+    [formatFromUsd],
+  )
 
   const onChange = (e) => setForm({ ...form, [e.target.name]: e.target.value })
 
@@ -67,10 +79,10 @@ export default function Contact() {
                 <label>Phone / WhatsApp
                   <input type="tel" name="phone" value={form.phone} onChange={onChange} placeholder="+1 (555) 123-4567" required />
                 </label>
-                <label>Estimated Budget (USD)
+                <label>Estimated Budget ({currency})
                   <select name="budget" value={form.budget} onChange={onChange}>
-                    {BUDGET_OPTIONS.map((b) => (
-                      <option key={b}>{b}</option>
+                    {budgetOptions.map((b) => (
+                      <option key={b.value} value={b.value}>{b.label}</option>
                     ))}
                   </select>
                 </label>
