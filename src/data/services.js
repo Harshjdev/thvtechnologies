@@ -1,4 +1,170 @@
 export const SERVICE_DETAILS = {
+  'website-design': {
+    slug: 'website-design',
+    icon: '✨',
+    title: 'Website Design',
+    eyebrow: 'Website Design',
+    tagline: 'Conversion-focused websites designed to turn local visitors into calls and bookings.',
+    description:
+      'Your website is often the first impression a customer has of your business. We design clean, mobile-first, high-trust websites for home-service businesses, dental clinics, med spas, and local brands — structured from the ground up for phone calls, quote requests, and online bookings.',
+    highlights: [
+      { label: 'Focus', value: 'Calls, Leads & Bookings' },
+      { label: 'Turnaround', value: '14-Day Launch Option' },
+      { label: 'Mobile-First', value: 'Click-to-Call & Fast Load' },
+    ],
+    offerings: [
+      {
+        title: 'Conversion-First Page Layouts',
+        text: 'Above-the-fold clarity with click-to-call buttons, clear service headlines, and friction-free quote or booking forms.',
+      },
+      {
+        title: 'Mobile-First Responsive Design',
+        text: 'Designed for smartphone visitors first so customers on the go can read services, check reviews, and tap to call in seconds.',
+      },
+      {
+        title: 'Trust & Credibility Sections',
+        text: 'Dedicated placement for Google reviews, licenses, warranties, before-and-after galleries, and real team photography.',
+      },
+      {
+        title: 'Service & Location Page Templates',
+        text: 'Scalable page layouts for each core service and target city so visitors immediately see you serve their area.',
+      },
+      {
+        title: 'Online Booking & Lead Capture',
+        text: 'Seamless integration with Calendly, Jobber, ServiceTitan, Housecall Pro, or custom multi-step intake forms.',
+      },
+      {
+        title: 'Website Redesigns',
+        text: 'Transform outdated, slow, or template-heavy sites into modern, trustworthy brand experiences without losing existing search equity.',
+      },
+    ],
+    deliverables: [
+      'Custom, mobile-first UI design tailored to your industry and brand',
+      'Click-to-call header, sticky mobile CTA, and conversion-tested forms',
+      'Dedicated service page and service-area page templates',
+      'Review showcase, trust badges, and FAQ section layouts',
+      'On-page SEO structure (headings, alt text, metadata, clean URLs)',
+      'Fast-loading assets, SSL setup, and full handover access',
+    ],
+    idealFor: [
+      'Plumbing, HVAC, roofing, electrical, and home-service companies',
+      'Dental practices, med spas, and local healthcare clinics',
+      'Small businesses upgrading from a Facebook Page or dated template',
+      'Growing teams needing a clear $799–$1,499+ conversion website',
+    ],
+    techStack: ['Figma', 'React', 'Next.js', 'Vite', 'WordPress', 'Tailwind CSS', 'GA4', 'Schema Markup'],
+    process: [
+      { no: '01', title: 'Audit & Conversion Plan', text: 'We review your current site, competitors, and customer journey to map out the pages and CTAs that drive calls.' },
+      { no: '02', title: 'Wireframes & Visual Design', text: 'You review clean, mobile-first layouts built around your real services, photos, and trust signals.' },
+      { no: '03', title: 'Build & Speed Tuning', text: 'We turn the approved design into a fast, responsive website with forms, booking links, and tracking wired up.' },
+      { no: '04', title: 'Launch & Support', text: 'Cross-device QA, live launch, Search Console verification, and post-launch support so everything runs smoothly.' },
+    ],
+    faqs: [
+      {
+        q: 'How is Website Design different from Website Development?',
+        a: 'Website Design focuses on visual hierarchy, mobile UX, trust signals, and conversion layout so visitors take action. Website Development covers the full technical build, CMS, e-commerce, and custom integrations — and we can handle both together.',
+      },
+      {
+        q: 'Can you design a website for my specific trade or clinic?',
+        a: 'Yes. We design tailored layouts for HVAC, plumbing, roofing, dental, med spa, and other local service businesses.',
+      },
+      {
+        q: 'Do you include click-to-call and online booking?',
+        a: 'Yes. Every local service design includes prominent click-to-call buttons, lead forms, and optional calendar or CRM booking links.',
+      },
+      {
+        q: 'What does a small-business website design cost?',
+        a: 'Starter 5-page sites begin at $799 and Growth packages with service-area pages and booking integrations are $1,499. See our Pricing page for full details.',
+      },
+    ],
+    ctaTitle: 'Want a website designed to bring in more calls?',
+    ctaText: 'Book a free 15-minute website audit and get clear recommendations for your business.',
+    relatedSlugs: ['website-development', 'local-seo', 'ui-ux-design'],
+  },
+
+  'local-seo': {
+    slug: 'local-seo',
+    icon: '📍',
+    title: 'Local SEO Services',
+    eyebrow: 'Local SEO Services',
+    tagline: 'Rank higher in Google Maps 3-Pack and capture ready-to-buy local customers.',
+    description:
+      'When local customers search for a service near them, the top 3 Google Maps results get most of the calls. Our Local SEO Services optimize your Google Business Profile, local citations, reviews strategy, and service-area pages so your business shows up where buyers are looking.',
+    highlights: [
+      { label: 'Goal', value: 'Google Maps 3-Pack & Calls' },
+      { label: 'Timeline', value: '3–6 Months Momentum' },
+      { label: 'Reporting', value: 'Calls, Rankings & GBP Metrics' },
+    ],
+    offerings: [
+      {
+        title: 'Google Business Profile Optimization',
+        text: 'Accurate primary & secondary categories, full service descriptions, geo-relevant photos, Q&A, and weekly Google Posts.',
+      },
+      {
+        title: 'Service-Area & City Pages',
+        text: 'Helpful, non-spammy local landing pages targeting the exact services and cities you cover.',
+      },
+      {
+        title: 'Review Generation & Reputation System',
+        text: 'Policy-safe SMS, email, and QR code review workflows plus professional review response templates.',
+      },
+      {
+        title: 'Local Citations & NAP Consistency',
+        text: 'Clean up and align your Name, Address, and Phone number across key directories like Yelp, Apple Maps, Bing, and industry sites.',
+      },
+      {
+        title: 'On-Page & Local Schema Markup',
+        text: 'LocalBusiness schema, optimized title tags, meta descriptions, internal linking, and mobile speed improvements.',
+      },
+      {
+        title: 'Transparent Monthly Tracking',
+        text: 'Clear reporting on Google Business Profile calls, direction requests, keyword movement, and organic leads.',
+      },
+    ],
+    deliverables: [
+      'Complete Google Business Profile audit and category/service optimization',
+      'Local keyword research mapped to your services and target cities',
+      'On-page SEO updates, internal linking, and LocalBusiness JSON-LD schema',
+      'NAP citation audit and cleanup across core local directories',
+      'Policy-compliant review request templates (SMS, email, and QR code)',
+      'Monthly progress report focused on calls, visibility, and next steps',
+    ],
+    idealFor: [
+      'HVAC, plumbing, electrical, roofing, and cleaning businesses',
+      'Dental clinics, med spas, and local medical practices',
+      'Single-location or multi-city service businesses wanting more Maps calls',
+      'Businesses tired of vague SEO promises and looking for honest execution',
+    ],
+    techStack: ['Google Business Profile', 'Google Search Console', 'GA4', 'Local Schema', 'BrightLocal', 'PageSpeed Insights'],
+    process: [
+      { no: '01', title: 'Local Audit & Baseline', text: 'We audit your Google Business Profile, website, citations, reviews, and top 3 local competitors.' },
+      { no: '02', title: 'Profile & On-Page Fixes', text: 'Month 1 focuses on GBP optimization, category fixes, core service pages, and technical SEO basics.' },
+      { no: '03', title: 'Citations, Reviews & City Pages', text: 'Months 2–3 build authority through consistent citations, steady genuine reviews, and targeted local pages.' },
+      { no: '04', title: 'Track, Refine & Scale', text: 'Months 4–6+ compound rankings into calls, with ongoing content, GBP posts, and conversion tuning.' },
+    ],
+    faqs: [
+      {
+        q: 'How long does local SEO take to show results?',
+        a: 'Most local businesses see early movement in 1–3 months and stronger, more consistent rankings and calls within 3–6 months, depending on competition and starting point.',
+      },
+      {
+        q: 'Can you guarantee #1 rankings on Google Maps?',
+        a: 'No honest SEO provider can guarantee a #1 spot because Google controls its algorithm. We focus on proven fundamentals that steadily improve your visibility and calls.',
+      },
+      {
+        q: 'Do you buy fake reviews or keyword-stuff business names?',
+        a: 'Never. Both violate Google policies and risk profile suspension. We help you earn genuine reviews from real customers safely.',
+      },
+      {
+        q: 'Do I need a website for Local SEO to work?',
+        a: 'A strong Google Business Profile helps, but pairing it with a fast, well-structured website significantly improves your ability to rank and convert visitors.',
+      },
+    ],
+    ctaTitle: 'Ready to get found in Google Maps & local search?',
+    ctaText: 'Book a free 15-minute local SEO audit and see what is holding back your rankings.',
+    relatedSlugs: ['website-design', 'digital-marketing', 'website-development'],
+  },
+
   'website-development': {
     slug: 'website-development',
     icon: '🌐',

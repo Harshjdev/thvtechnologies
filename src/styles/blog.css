@@ -34,6 +34,8 @@
 .post-body{display:grid;gap:18px}
 .post-body h2{font-size:clamp(1.32rem,2.4vw,1.62rem);margin-top:16px;margin-bottom:2px;color:var(--tx);line-height:1.25}
 .post-body p{color:var(--mute);font-size:1.02rem;line-height:1.78}
+.post-body a{color:var(--p2);text-decoration:underline;text-underline-offset:3px;transition:color .2s}
+.post-body a:hover{color:#fff}
 .post-body ul,.post-body ol{padding-left:22px;display:grid;gap:10px;color:var(--mute);font-size:1rem;line-height:1.7}
 .post-body li::marker{color:var(--p2)}
 

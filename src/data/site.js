@@ -31,6 +31,8 @@ export const ABOUT_CARDS = [
 ]
 
 export const SERVICES = [
+  { slug: 'website-design', icon: '✨', title: 'Website Design', text: 'Conversion-focused, mobile-first website design built to turn visitors into calls and bookings.' },
+  { slug: 'local-seo', icon: '📍', title: 'Local SEO Services', text: 'Google Business Profile optimization, Maps 3-Pack rankings, local citations and service-area SEO.' },
   { slug: 'website-development', icon: '🌐', title: 'Website Development', text: 'Fast, responsive business websites, e-commerce stores and CMS-driven sites.' },
   { slug: 'web-app-development', icon: '💻', title: 'Web App Development', text: 'Custom dashboards, SaaS platforms, portals and admin systems built to scale.' },
   { slug: 'mobile-app-development', icon: '📱', title: 'Mobile App Development', text: 'Native and cross-platform apps for Android and iOS with smooth UX.' },

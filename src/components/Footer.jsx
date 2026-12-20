@@ -23,6 +23,8 @@ export default function Footer() {
         </div>
         <div>
           <h4>Services</h4>
+          <Link to="/services/website-design">Website Design</Link>
+          <Link to="/services/local-seo">Local SEO Services</Link>
           <Link to="/services/website-development">Website Development</Link>
           <Link to="/services/mobile-app-development">Mobile Apps</Link>
           <Link to="/services/ui-ux-design">UI/UX Design</Link>

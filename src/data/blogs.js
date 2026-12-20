@@ -158,7 +158,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Want to scale your home service business online? Find out more about our Pricing Page or our Website Design Services."
+        "text": "Want to scale your home service business online? Find out more about our <a href=\"/pricing\">Pricing Page</a> or our <a href=\"/services/website-design\">Website Design Services</a>."
       }
     ]
   },
@@ -342,7 +342,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "If you wish to further develop your online presence then investigate the Local SEO Services available from THV Technologies and progress in advancing your HVAC business."
+        "text": "If you wish to further develop your online presence then investigate the <a href=\"/services/local-seo\">Local SEO Services</a> available from <a href=\"/\">THV Technologies</a> and progress in advancing your HVAC business."
       }
     ]
   },
@@ -520,11 +520,11 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Find out more about our Website Design Services and discover how improved website design can assist your business development."
+        "text": "Find out more about our <a href=\"/services/website-design\">Website Design Services</a> and discover how improved website design can assist your business development."
       },
       {
         "type": "paragraph",
-        "text": "You can also refer to our guide on the costs of websites for a US home Service Business in 2027 to become familiar with website development charges."
+        "text": "You can also refer to our guide on the <a href=\"/blogs/home-service-website-cost\">costs of websites for a US home Service Business in 2027</a> to become familiar with website development charges."
       }
     ]
   },
@@ -705,7 +705,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Explore our Website Design Services and Local SEO Services to further progress your dental practice’s online impact."
+        "text": "Explore our <a href=\"/services/website-design\">Website Design Services</a> and <a href=\"/services/local-seo\">Local SEO Services</a> to further progress your dental practice’s online impact."
       }
     ]
   },
@@ -870,11 +870,11 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "If you wish to engage an expert to further develop your local online visibility, investigate THV Technologies’ Local SEO Services ."
+        "text": "If you wish to engage an expert to further develop your local online visibility, investigate THV Technologies’ <a href=\"/services/local-seo\">Local SEO Services</a>."
       },
       {
         "type": "paragraph",
-        "text": "Good management of a business’ Google Business Profile can aid trust development and enhance local customer engagement."
+        "text": "Good management of a business’ Google Business Profile can aid trust development and enhance local customer engagement. You can also explore our <a href=\"/blogs/hvac-local-seo-checklist\">HVAC Local SEO Checklist</a> and our guide on <a href=\"/blogs/how-to-get-more-google-reviews\">how to get more Google reviews</a>."
       }
     ]
   },
@@ -1027,7 +1027,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Visit our Website Design Services page and review our website pricing guide to ascertain the cost of constructing a professional business website."
+        "text": "Visit our <a href=\"/services/website-design\">Website Design Services</a> page, check our <a href=\"/pricing\">Pricing</a>, and review our <a href=\"/blogs/home-service-website-cost\">website pricing guide</a> to ascertain the cost of constructing a professional business website."
       }
     ]
   },
@@ -1193,6 +1193,10 @@ export const BLOGS = [
       {
         "type": "paragraph",
         "text": "Whilst not all customers will always have completely positive experiences, do not avoid or confront customers concerning any less favourable reviews that they may post."
+      },
+      {
+        "type": "paragraph",
+        "text": "For more ways to strengthen your local search presence, read our <a href=\"/blogs/google-business-profile-optimization\">Google Business Profile Optimization Guide</a> or explore THV Technologies’ <a href=\"/services/local-seo\">Local SEO Services</a>."
       }
     ]
   },
@@ -1355,7 +1359,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Find out more about our Website Design Services and read our article – Dental Website Design: 9 Things Patients Check Before They Book – to discover how to create an effective website which supports client confidence in your practice."
+        "text": "Find out more about our <a href=\"/services/website-design\">Website Design Services</a> and read our article – <a href=\"/blogs/dental-website-design-tips\">Dental Website Design: 9 Things Patients Check Before They Book</a> – to discover how to create an effective website which supports client confidence in your practice."
       }
     ]
   },
@@ -1554,7 +1558,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Before deciding on which service to use, why not review our Website Design Services and read our article – How Much Does a Website Cost for a US Home Service Business in 2027? – to help inform your decision."
+        "text": "Before deciding on which service to use, why not review our <a href=\"/services/website-design\">Website Design Services</a> and read our article – <a href=\"/blogs/home-service-website-cost\">How Much Does a Website Cost for a US Home Service Business in 2027?</a> – to help inform your decision."
       }
     ]
   },
@@ -1587,7 +1591,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "The first month is usually about building a strong foundation. An SEO provider may review your website, Google Business Profile, keywords, and local competitors."
+        "text": "The first month is usually about building a strong foundation. An SEO provider may review your website, <a href=\"/blogs/google-business-profile-optimization\">Google Business Profile</a>, keywords, and local competitors."
       },
       {
         "type": "paragraph",
@@ -1622,7 +1626,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "Getting genuine customer reviews also matters. Ask satisfied customers to share honest feedback without offering rewards or pressure."
+        "text": "Getting <a href=\"/blogs/how-to-get-more-google-reviews\">genuine customer reviews</a> also matters. Ask satisfied customers to share honest feedback without offering rewards or pressure."
       },
       {
         "type": "paragraph",
@@ -1749,7 +1753,7 @@ export const BLOGS = [
       },
       {
         "type": "paragraph",
-        "text": "If your local business needs help improving its online visibility, explore THV Technologies' website at https://thvtechnologies.com/ and learn how a stronger online presence can support your business growth."
+        "text": "If your local business needs help improving its online visibility, explore <a href=\"/\">THV Technologies</a> and our <a href=\"/services/local-seo\">local SEO services</a> to learn how a stronger online presence can support your business growth."
       }
     ]
   }

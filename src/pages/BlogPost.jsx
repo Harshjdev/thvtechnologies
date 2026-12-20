@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import Reveal from '../components/Reveal'
+import RichText from '../components/RichText'
 import SectionHead from '../components/SectionHead'
 import NotFound from './NotFound'
 import usePageTitle from '../hooks/usePageTitle'
@@ -15,7 +16,7 @@ function renderBlock(block, idx) {
     return (
       <ListTag key={idx}>
         {block.items.map((item, i) => (
-          <li key={i}>{item}</li>
+          <RichText as="li" html={item} key={i} />
         ))}
       </ListTag>
     )
@@ -45,7 +46,7 @@ function renderBlock(block, idx) {
       </div>
     )
   }
-  return <p key={idx}>{block.text}</p>
+  return <RichText html={block.text} key={idx} />
 }
 
 export default function BlogPost() {
